@@ -65,7 +65,7 @@ declare module Druid {
     // http://druid.io/docs/latest/querying/timeseriesquery.html
     type Intervals = string | string[];
 
-    type Ordering = "lexicographic" | "alphanumeric" | "numeric" | "strlen";
+    type Ordering = "lexicographic" | "alphanumeric" | "numeric" | "strlen" | "version";
 
     // http://druid.io/docs/latest/Filters.html
     interface Filter {

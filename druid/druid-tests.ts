@@ -371,6 +371,17 @@ let boundFilter: Druid.Filter = {
   "ordering": "numeric"
 };
 
+let boundFilterVersion: Druid.Filter = {
+  "type": "bound",
+  "dimension": "appVersion",
+  "lower": "0.0.4",
+  "lowerStrict": true,
+  "upper": "0.0.18" ,
+  "upperStrict": true,
+  "ordering": "version"
+};
+
+
 let extractionFnFilter: Druid.Filter = {
   "type": "extraction",
   "dimension": "product",
